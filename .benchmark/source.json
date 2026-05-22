@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/cloudnative-pg/cloudnative-pg",
+  "workflow_path": ".github/workflows/continuous-delivery.yml",
+  "source_commit_sha": "8e5b2c13b34158722c15bb48bd165e5bee00ec81",
+  "source_successful_run_url": "https://github.com/cloudnative-pg/cloudnative-pg/actions/runs/26273840780",
+  "imported_at": "2026-05-22T14:58:46.616780+00:00"
+}
